@@ -12,9 +12,13 @@ const archives = {
     path: "archives/interlude-01/"
   },
     BietjieAltyd: {
-    passwordHash: "e8718479c2d700427d62e4627dfa6f2ad2f612a6c5ace3dc7010e5a58eaf54f5",
-    path: "archives/03/"
-  }
+  passwordHash: "e8718479c2d700427d62e4627dfa6f2ad2f612a6c5ace3dc7010e5a58eaf54f5",
+  path: "archives/03/"
+},
+FromaDistance: {
+  passwordHash: "24a5c5db795c3d67aa249e1199054f4b6c030a563090c30e4dff75ad23cc8e95",
+  path: "archives/04/"
+}
 };
 
 const master = {
