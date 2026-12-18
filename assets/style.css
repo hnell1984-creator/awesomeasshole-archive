@@ -427,4 +427,53 @@ footer{text-align:center;font:700 10px Arial,sans-serif;letter-spacing:2px;color
   color: #217346 !important;
 }
 
+/* =========================================================
+   THE UNITED MONKEY REALM — LOGIN BRANDING
+   ========================================================= */
+
+.old-organisation {
+  position: relative;
+  display: inline-block;
+  margin: 13px 0 0;
+  color: #b38bc5;
+  font: 10px/1.5 Arial, sans-serif;
+  letter-spacing: 3.4px;
+  text-transform: uppercase;
+}
+
+.old-organisation::after {
+  content: "";
+  position: absolute;
+  left: -3%;
+  top: 50%;
+  width: 106%;
+  height: 3px;
+  background: var(--orange);
+  transform: rotate(-2deg);
+  border-radius: 50%;
+}
+
+.realm-name {
+  margin: 5px 0 0;
+  color: var(--orange);
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-size: clamp(25px, 5vw, 36px);
+  font-style: italic;
+  line-height: 1.3;
+  text-shadow: 0 0 12px rgba(255, 107, 26, 0.15);
+  position: relative;
+}
+
+.realm-name::after {
+  content: "";
+  display: block;
+  width: 45%;
+  height: 3px;
+  margin: 1px auto 0;
+  background: var(--orange);
+  border-radius: 50%;
+  transform: rotate(-3deg);
+}
+
+
 .archive-story .audio
