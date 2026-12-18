@@ -475,11 +475,11 @@ footer{text-align:center;font:700 10px Arial,sans-serif;letter-spacing:2px;color
   position: absolute;
   color: var(--orange);
   font-family: Georgia, serif;
-  font-size: 15px;
+  font-size: 13px;
   line-height: 1;
-  top: -3px;
-  left: 58%;
-  transform: translateX(-50%);
+  top: -5px;
+  left: 50%;
+  transform: translateX(-35%);
 }
 
 .realm-name::after {
